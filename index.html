@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Habit Tracker by SWC</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="page">
+    <header class="hero">
+      <h1 class="title">Habit Tracker by SWC</h1>
+      <p class="tagline">Build tiny wins. Choose a date, add a habit, tap days, keep the streak alive.</p>
+    </header>
+
+    <main class="card">
+      <section class="controls">
+        <div class="row">
+          <input id="habitName" class="input" placeholder="Habit name example write, run, read">
+          <input id="dateSelect" type="date" class="input small">
+          <button id="newHabit" class="btn">Add habit</button>
+        </div>
+      </section>
+
+      <section id="boards" class="boards"></section>
+    </main>
+
+    <footer class="foot">
+      <button id="exportBtn" class="btn">Export data</button>
+      <button id="importBtn" class="btn ghost">Import data</button>
+      <input id="fileInput" type="file" accept="application/json" hidden>
+    </footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
