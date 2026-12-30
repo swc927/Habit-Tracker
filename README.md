@@ -19,3 +19,7 @@ A tiny glowing habit tracker. Each habit board has its own colour and a motivati
 3. Pick any date. The app anchors the board to that month automatically.
 4. Press Add habit.
 5. Tap days to toggle completion. Watch your streak and enjoy the quotes.
+
+## Tool update
+
+Use the selected local calendar day in all time zones.

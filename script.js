@@ -753,7 +753,7 @@ function render() {
 
 function addHabit() {
   const name = habitNameEl.value.trim() || "My habit";
-  const picked = dateSelect.value ? new Date(dateSelect.value) : new Date();
+  const picked = dateSelect.value ? new Date(dateSelect.value + "T00:00:00") : new Date();
   const year = picked.getFullYear();
   const month = picked.getMonth();
   const colour = COLOURS[Math.floor(Math.random() * COLOURS.length)];
